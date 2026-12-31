@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 
-const REPO = "https://github.com/MuhammadAnwar16/FactGuard-Multilingual-Fake-News-Detection-System";
+const REPO = "https://github.com/anwarshah16/FactGuard-Multilingual-Fake-News-Detection-System";
 
 export default function Footer() {
   return (
