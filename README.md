@@ -1,6 +1,6 @@
 # FactGuard
 
-[![CI](https://github.com/MuhammadAnwar16/FactGuard-Multilingual-Fake-News-Detection-System/actions/workflows/ci.yml/badge.svg)](https://github.com/MuhammadAnwar16/FactGuard-Multilingual-Fake-News-Detection-System/actions/workflows/ci.yml)
+[![CI](https://github.com/anwarshah16/FactGuard-Multilingual-Fake-News-Detection-System/actions/workflows/ci.yml/badge.svg)](https://github.com/anwarshah16/FactGuard-Multilingual-Fake-News-Detection-System/actions/workflows/ci.yml)
 
 **Check a claim against its sources, in the language it was written in.**
 
@@ -77,7 +77,7 @@ These are existing public models, used as published. FactGuard does not train it
 ## Run it
 
 ```bash
-git clone https://github.com/MuhammadAnwar16/FactGuard-Multilingual-Fake-News-Detection-System.git factguard
+git clone https://github.com/anwarshah16/FactGuard-Multilingual-Fake-News-Detection-System.git factguard
 cd factguard
 
 # 1. Install
@@ -194,7 +194,7 @@ Bug reports, test claims in more languages and code are welcome. Start with [CON
 
 ## Team
 
-Built by Muhammad Anwar, Asfandyar Shabbir and Anamta Nadeem as a final year project at COMSATS University Islamabad, Abbottabad Campus, supervised by Dr. Faisal Rehman.
+Built by [Muhammad Anwar](https://anwarshah.com), Asfandyar Shabbir and Anamta Nadeem as a final year project at COMSATS University Islamabad, Abbottabad Campus, supervised by Dr. Faisal Rehman.
 
 ## License
 
